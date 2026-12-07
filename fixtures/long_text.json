@@ -210,13 +210,13 @@
     "due_count": 0,
     "items": [
       {
-        "id": "library-hold",
+        "id": "streaming-credit",
         "label": "Streaming bundle credit from the card that came with a monthly allowance",
         "amount": "$240 this calendar year, $20 a month",
         "deadline": "2027-04-10",
         "days_left": 128,
         "due": false,
-        "how": "Borrow it before the hold lapses."
+        "how": "Spend it when the weekly limit runs low, before it expires."
       },
       {
         "id": "gym-credit",

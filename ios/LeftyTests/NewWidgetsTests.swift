@@ -121,7 +121,7 @@ final class NewWidgetsTests: XCTestCase {
     func testExpiringShowsTheSoonest() {
         let (snap, now) = Fixtures.snapshot("default")
         let m = snap.expiringModel(now: now)
-        XCTAssertEqual(m.shown?.item.label, "Library ebook hold")
+        XCTAssertEqual(m.shown?.item.label, "Claude limit reset")
         XCTAssertEqual(m.shown?.daysLeft, 7)
         XCTAssertEqual(m.shown?.due, false)
         XCTAssertEqual(m.more, 3)

@@ -198,13 +198,13 @@
     "due_count": 1,
     "items": [
       {
-        "id": "library-hold",
-        "label": "Library ebook hold",
+        "id": "claude-reset",
+        "label": "Claude limit reset",
         "amount": "1 banked",
         "deadline": "2026-12-03",
         "days_left": 0,
         "due": true,
-        "how": "Borrow it before the hold lapses."
+        "how": "Spend it when the weekly limit runs low, before it expires."
       },
       {
         "id": "gym-credit",
