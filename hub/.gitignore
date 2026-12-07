@@ -1,0 +1,6 @@
+.pytest_cache/
+.venv/
+__pycache__/
+/hub.env
+/data/
+/config/scenes.json

@@ -1,0 +1,26 @@
+# secrets and local config
+.env
+*.env
+CLAUDE.local.md
+# state, logs
+*.db
+*.sqlite*
+*.log
+state/
+# python
+.venv/
+__pycache__/
+*.pyc
+# xcode / build output
+ios/build/
+ios/*.xcodeproj/
+ios/DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+# QA output
+qa/out/
+ios/qa/out/
+
+# the Substack draft stays out of the public repo
+docs/public/POST.md

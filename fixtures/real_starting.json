@@ -1,0 +1,50 @@
+{
+  "v": 1,
+  "generated_at": "2026-12-03T14:10:00-05:00",
+  "tz": "America/New_York",
+  "weather": {
+    "ok": false,
+    "reason": "starting",
+    "as_of": null
+  },
+  "today": {
+    "ok": false,
+    "reason": "starting",
+    "as_of": null
+  },
+  "needs_you": {
+    "ok": false,
+    "reason": "starting",
+    "as_of": null
+  },
+  "scenes": {
+    "ok": false,
+    "reason": "starting",
+    "as_of": null
+  },
+  "tv": {
+    "ok": false,
+    "reason": "starting",
+    "as_of": null
+  },
+  "reading": {
+    "ok": false,
+    "reason": "logged_out",
+    "as_of": null
+  },
+  "out": {
+    "ok": false,
+    "reason": "starting",
+    "as_of": null
+  },
+  "expiring": {
+    "ok": false,
+    "reason": "starting",
+    "as_of": null
+  },
+  "daisy": {
+    "ok": false,
+    "reason": "starting",
+    "as_of": null
+  }
+}

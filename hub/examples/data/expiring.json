@@ -1,0 +1,42 @@
+{
+  "count": 4,
+  "due_count": 0,
+  "items": [
+    {
+      "id": "library-hold",
+      "label": "Library ebook hold",
+      "amount": "1 banked",
+      "deadline": "2026-12-10",
+      "days_left": 7,
+      "due": false,
+      "how": "Borrow it before the hold lapses."
+    },
+    {
+      "id": "gym-credit",
+      "label": "Gym store credit",
+      "amount": "$75 this quarter",
+      "deadline": "2026-12-31",
+      "days_left": 28,
+      "due": false,
+      "how": "In store or online, paid with that card."
+    },
+    {
+      "id": "airline",
+      "label": "Airline fee credit",
+      "amount": "$200 this year",
+      "deadline": "2026-12-31",
+      "days_left": 28,
+      "due": false,
+      "how": "Bag fees on your chosen airline."
+    },
+    {
+      "id": "lounge",
+      "label": "Airport lounge visits",
+      "amount": "4 visits",
+      "deadline": "2027-01-31",
+      "days_left": 59,
+      "due": false,
+      "how": "Visits reset Jan 31."
+    }
+  ]
+}

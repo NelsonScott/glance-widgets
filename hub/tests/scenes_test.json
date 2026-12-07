@@ -1,0 +1,14 @@
+{
+  "scenes": [
+    {"id": "evening_relax", "name": "Evening Relax", "script": "script.scene_evening", "kind": "solid",
+     "color": "#FF8C32", "check": {"light.living_room_lamp": [255, 140, 50]}},
+    {"id": "movie_night", "name": "Movie Night", "script": "script.scene_movie", "kind": "dim",
+     "color": "#FFF1E0", "check": {"light.tv_backlight": [255, 241, 224]}},
+    {"id": "chill_gaming", "name": "Chill Gaming", "script": "script.scene_gaming", "kind": "effect",
+     "color": "#28AAD2", "effect_colors": ["#28AAD2", "#7832DC"], "check": {"light.living_room_lamp": [40, 170, 210]}},
+    {"id": "cyberpunk", "name": "Cyberpunk", "script": "script.scene_neon", "kind": "effect",
+     "color": "#00C8FF", "effect_colors": ["#00C8FF", "#FF00C8"], "check": {"light.living_room_lamp": [0, 200, 255]}}
+  ],
+  "other_scripts": ["script.scene_aurora", "script.palette_rotate"],
+  "all_lights": {"lights": ["light.all_lights"], "switches": ["switch.kitchen_light"]}
+}

@@ -1,0 +1,15 @@
+{
+  "_about": "Your scene buttons, in display order (the widget shows the first four). Copy to scenes.json and edit; the hub rereads it when it changes. script: the Home Assistant script the button runs. kind: solid, dim or effect (how the swatch is drawn). color / effect_colors: the swatch. check: lights that must still be on, in that rgb (within 30 per channel), for the scene to count as active; leave it out and a scene is active from its run until another scene runs. other_scripts: scene-like scripts that are not buttons; when one ran last, no button is active. all_lights: what All on and All off switch.",
+  "scenes": [
+    {"id": "evening_relax", "name": "Evening Relax", "script": "script.scene_evening", "kind": "solid",
+     "color": "#FF8C32", "check": {"light.living_room_lamp": [255, 140, 50]}},
+    {"id": "movie_night", "name": "Movie Night", "script": "script.scene_movie", "kind": "dim",
+     "color": "#FFF1E0", "check": {"light.tv_backlight": [255, 241, 224]}},
+    {"id": "chill_gaming", "name": "Chill Gaming", "script": "script.scene_gaming", "kind": "effect",
+     "color": "#28AAD2", "effect_colors": ["#28AAD2", "#7832DC"], "check": {"light.living_room_lamp": [40, 170, 210]}},
+    {"id": "cyberpunk", "name": "Cyberpunk", "script": "script.scene_neon", "kind": "effect",
+     "color": "#00C8FF", "effect_colors": ["#00C8FF", "#FF00C8"], "check": {"light.living_room_lamp": [0, 200, 255]}}
+  ],
+  "other_scripts": [],
+  "all_lights": {"lights": ["light.all_lights"], "switches": []}
+}

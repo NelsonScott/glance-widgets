@@ -1,0 +1,77 @@
+{
+  "researched_at": "2026-12-03T09:04:00-05:00",
+  "items": [
+    {
+      "id": "p1",
+      "title": "Riverside Rivets vs Harbor Gulls",
+      "start": "2026-12-05T12:00:00-05:00",
+      "venue": "Riverside Arena",
+      "area": "Downtown",
+      "why": "Home opener at the arena",
+      "category": "game",
+      "price_from": 38,
+      "hot": false,
+      "url": "https://example.com/arena"
+    },
+    {
+      "id": "p2",
+      "title": "Velvet Static",
+      "start": "2026-12-05T20:00:00-05:00",
+      "venue": "The Northside Hall",
+      "area": "Northside",
+      "why": "Local art-rock band, last of two nights",
+      "category": "music",
+      "price_from": null,
+      "hot": true,
+      "url": "https://example.com/northside-hall"
+    },
+    {
+      "id": "p3",
+      "title": "Late show at the Basement Club",
+      "start": "2026-12-07T19:00:00-05:00",
+      "venue": "The Basement Club",
+      "area": "Old Town",
+      "why": "Five comics, one late set",
+      "category": "comedy",
+      "price_from": 25,
+      "hot": false,
+      "url": "https://example.com/basement-club"
+    },
+    {
+      "id": "p4",
+      "title": "Open mic at the Basement Club",
+      "start": "2026-12-07T19:35:00-05:00",
+      "venue": "The Basement Club, Upstairs",
+      "area": "Old Town",
+      "why": "A comic you follow is on the lineup",
+      "category": "comedy",
+      "price_from": null,
+      "hot": false,
+      "url": "https://example.com/basement-club"
+    },
+    {
+      "id": "p5",
+      "title": "College basketball doubleheader",
+      "start": "2026-12-08T18:30:00-05:00",
+      "venue": "Riverside Arena",
+      "area": "Downtown",
+      "why": "Two college games back to back",
+      "category": "game",
+      "price_from": 45,
+      "hot": false,
+      "url": "https://example.com/arena"
+    },
+    {
+      "id": "p6",
+      "title": "Open mic at the Basement Club",
+      "start": "2026-12-08T19:30:00-05:00",
+      "venue": "The Basement Club, Mill St",
+      "area": "Old Town",
+      "why": "A comic you follow is on the lineup",
+      "category": "comedy",
+      "price_from": null,
+      "hot": false,
+      "url": "https://example.com/basement-club"
+    }
+  ]
+}

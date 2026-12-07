@@ -1,0 +1,342 @@
+{
+  "v": 1,
+  "generated_at": "2026-12-03T14:10:00-05:00",
+  "tz": "America/New_York",
+  "weather": {
+    "ok": true,
+    "as_of": "2026-12-03T14:05:00-05:00",
+    "place": "Riverside",
+    "temp_f": 53,
+    "condition": "cloudy",
+    "high_f": 55,
+    "low_f": 41
+  },
+  "today": {
+    "ok": true,
+    "as_of": "2026-12-03T14:09:00-05:00",
+    "event": {
+      "id": "fixture-1",
+      "title": "Book Club Social",
+      "start": "2026-12-03T19:00:00-05:00",
+      "end": "2026-12-03T21:00:00-05:00",
+      "place_name": "The Lantern Room",
+      "place_area": "Harbor District",
+      "leave_by": "2026-12-03T18:05:00-05:00",
+      "travel": {
+        "mode": "transit",
+        "minutes": 50,
+        "legs": [
+          {
+            "kind": "subway",
+            "line": "G",
+            "color": "#2E9E4F",
+            "to": "Central"
+          },
+          {
+            "kind": "subway",
+            "line": "B",
+            "color": "#2F6FD6",
+            "to": "Harbor Sq"
+          }
+        ]
+      },
+      "maps_url": "https://www.google.com/maps"
+    },
+    "after": {
+      "title": "Saturday run club",
+      "start": "2026-12-05T09:30:00-05:00"
+    }
+  },
+  "needs_you": {
+    "ok": true,
+    "as_of": "2026-12-03T14:09:00-05:00",
+    "count": 0,
+    "items": [],
+    "stewards_working": 4,
+    "url": null
+  },
+  "scenes": {
+    "ok": true,
+    "as_of": "2026-12-03T14:10:00-05:00",
+    "lights_on": true,
+    "active": "evening_relax",
+    "items": [
+      {
+        "id": "evening_relax",
+        "name": "Evening Relax",
+        "kind": "solid",
+        "color": "#FF8C32"
+      },
+      {
+        "id": "movie_night",
+        "name": "Movie Night",
+        "kind": "dim",
+        "color": "#FFF1E0"
+      },
+      {
+        "id": "chill_gaming",
+        "name": "Chill Gaming",
+        "kind": "effect",
+        "color": "#28AAD2"
+      },
+      {
+        "id": "cyberpunk",
+        "name": "Cyberpunk",
+        "kind": "effect",
+        "color": "#00C8FF",
+        "effect_colors": [
+          "#00C8FF",
+          "#FF2D95",
+          "#7A5CFF"
+        ]
+      }
+    ]
+  },
+  "tv": {
+    "ok": true,
+    "as_of": "2026-12-03T14:10:00-05:00",
+    "name": "Living room TV",
+    "power": "on",
+    "app": "YouTube",
+    "title": null,
+    "playing": true,
+    "volume": 25,
+    "muted": false
+  },
+  "reading": {
+    "ok": true,
+    "as_of": "2026-12-03T13:40:00-05:00",
+    "source": "kindle",
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "percent": null,
+    "open_url": "kindle://"
+  },
+  "out": {
+    "ok": true,
+    "as_of": "2026-12-03T14:09:00-05:00",
+    "researched_at": "2026-12-03T09:04:00-05:00",
+    "items": [
+      {
+        "id": "p1",
+        "title": "Riverside Rivets vs Harbor Gulls",
+        "start": "2026-12-05T12:00:00-05:00",
+        "venue": "Riverside Arena",
+        "area": "Downtown",
+        "why": "Home opener at the arena",
+        "category": "game",
+        "price_from": 38,
+        "hot": false,
+        "url": "https://example.com/arena"
+      },
+      {
+        "id": "p2",
+        "title": "Velvet Static",
+        "start": "2026-12-05T20:00:00-05:00",
+        "venue": "The Northside Hall",
+        "area": "Northside",
+        "why": "Local art-rock band, last of two nights",
+        "category": "music",
+        "price_from": null,
+        "hot": true,
+        "url": "https://example.com/northside-hall"
+      },
+      {
+        "id": "p3",
+        "title": "Late show at the Basement Club",
+        "start": "2026-12-07T19:00:00-05:00",
+        "venue": "The Basement Club",
+        "area": "Old Town",
+        "why": "Five comics, one late set",
+        "category": "comedy",
+        "price_from": 25,
+        "hot": false,
+        "url": "https://example.com/basement-club"
+      },
+      {
+        "id": "p4",
+        "title": "Open mic at the Basement Club",
+        "start": "2026-12-07T19:35:00-05:00",
+        "venue": "The Basement Club, Upstairs",
+        "area": "Old Town",
+        "why": "A comic you follow is on the lineup",
+        "category": "comedy",
+        "price_from": null,
+        "hot": false,
+        "url": "https://example.com/basement-club"
+      },
+      {
+        "id": "p5",
+        "title": "College basketball doubleheader",
+        "start": "2026-12-08T18:30:00-05:00",
+        "venue": "Riverside Arena",
+        "area": "Downtown",
+        "why": "Two college games back to back",
+        "category": "game",
+        "price_from": 45,
+        "hot": false,
+        "url": "https://example.com/arena"
+      },
+      {
+        "id": "p6",
+        "title": "Open mic at the Basement Club",
+        "start": "2026-12-08T19:30:00-05:00",
+        "venue": "The Basement Club, Mill St",
+        "area": "Old Town",
+        "why": "A comic you follow is on the lineup",
+        "category": "comedy",
+        "price_from": null,
+        "hot": false,
+        "url": "https://example.com/basement-club"
+      }
+    ]
+  },
+  "expiring": {
+    "ok": true,
+    "as_of": "2026-12-03T14:09:00-05:00",
+    "count": 4,
+    "due_count": 0,
+    "items": [
+      {
+        "id": "library-hold",
+        "label": "Library ebook hold",
+        "amount": "1 banked",
+        "deadline": "2026-12-10",
+        "days_left": 7,
+        "due": false,
+        "how": "Borrow it before the hold lapses."
+      },
+      {
+        "id": "gym-credit",
+        "label": "Gym store credit",
+        "amount": "$75 this quarter",
+        "deadline": "2026-12-31",
+        "days_left": 28,
+        "due": false,
+        "how": "In store or online, paid with that card."
+      },
+      {
+        "id": "airline",
+        "label": "Airline fee credit",
+        "amount": "$200 this year",
+        "deadline": "2026-12-31",
+        "days_left": 28,
+        "due": false,
+        "how": "Bag fees on your chosen airline."
+      },
+      {
+        "id": "lounge",
+        "label": "Airport lounge visits",
+        "amount": "4 visits",
+        "deadline": "2027-01-31",
+        "days_left": 59,
+        "due": false,
+        "how": "Visits reset Jan 31."
+      }
+    ]
+  },
+  "daisy": {
+    "ok": true,
+    "as_of": "2026-12-03T14:09:00-05:00",
+    "items": [
+      {
+        "id": "fixa",
+        "from": "2026-12-03T07:00:00-05:00",
+        "taken": "2026-10-22",
+        "url": "/v1/daisy/photo/fixa.jpg",
+        "asset": {
+          "uuid": "1B7C0E52-6F1A-4D0B-9C8E-2A5F4E7D3B10",
+          "cloud_id": "5D2E9A71-3C44-4F6B-8E1D-7A0B9C2F6E31:001:AQx3fixtureAAAAAAAAAAAAAAAAA",
+          "taken_at": "2026-10-22T16:41:07-04:00",
+          "filename": "IMG_4127.JPG",
+          "width": 1600,
+          "height": 1200
+        }
+      },
+      {
+        "id": "fixb",
+        "from": "2026-12-03T12:00:00-05:00",
+        "taken": "2025-07-04",
+        "url": "/v1/daisy/photo/fixb.jpg",
+        "asset": {
+          "uuid": "8E4A2C19-0B7D-4E35-A6F2-91C3D5E7B804",
+          "cloud_id": null,
+          "taken_at": "2025-07-04T11:05:42-04:00",
+          "filename": "IMG_0880.HEIC",
+          "width": 3024,
+          "height": 4032
+        }
+      },
+      {
+        "id": "fixc",
+        "from": "2026-12-03T17:00:00-05:00",
+        "taken": "2024-12-25",
+        "url": "/v1/daisy/photo/fixc.jpg",
+        "asset": {
+          "uuid": "C3F19D06-27AB-4C81-B5E4-6D0A8F2E1C97",
+          "cloud_id": "A90C4E2B-61D7-4B3A-9F58-0E2C7D1B4A66:001:AWr9fixtureCCCCCCCCCCCCCCCCC",
+          "taken_at": "2024-12-25T09:30:15-05:00",
+          "filename": "IMG_9012.HEIC",
+          "width": 4032,
+          "height": 3024
+        }
+      },
+      {
+        "id": "fixd",
+        "from": "2026-12-03T21:00:00-05:00",
+        "taken": null,
+        "url": "/v1/daisy/photo/fixd.jpg",
+        "asset": null
+      },
+      {
+        "id": "fixa",
+        "from": "2026-12-04T07:00:00-05:00",
+        "taken": "2026-10-22",
+        "url": "/v1/daisy/photo/fixa.jpg",
+        "asset": {
+          "uuid": "1B7C0E52-6F1A-4D0B-9C8E-2A5F4E7D3B10",
+          "cloud_id": "5D2E9A71-3C44-4F6B-8E1D-7A0B9C2F6E31:001:AQx3fixtureAAAAAAAAAAAAAAAAA",
+          "taken_at": "2026-10-22T16:41:07-04:00",
+          "filename": "IMG_4127.JPG",
+          "width": 1600,
+          "height": 1200
+        }
+      },
+      {
+        "id": "fixb",
+        "from": "2026-12-04T12:00:00-05:00",
+        "taken": "2025-07-04",
+        "url": "/v1/daisy/photo/fixb.jpg",
+        "asset": {
+          "uuid": "8E4A2C19-0B7D-4E35-A6F2-91C3D5E7B804",
+          "cloud_id": null,
+          "taken_at": "2025-07-04T11:05:42-04:00",
+          "filename": "IMG_0880.HEIC",
+          "width": 3024,
+          "height": 4032
+        }
+      },
+      {
+        "id": "fixc",
+        "from": "2026-12-04T17:00:00-05:00",
+        "taken": "2024-12-25",
+        "url": "/v1/daisy/photo/fixc.jpg",
+        "asset": {
+          "uuid": "C3F19D06-27AB-4C81-B5E4-6D0A8F2E1C97",
+          "cloud_id": "A90C4E2B-61D7-4B3A-9F58-0E2C7D1B4A66:001:AWr9fixtureCCCCCCCCCCCCCCCCC",
+          "taken_at": "2024-12-25T09:30:15-05:00",
+          "filename": "IMG_9012.HEIC",
+          "width": 4032,
+          "height": 3024
+        }
+      },
+      {
+        "id": "fixd",
+        "from": "2026-12-04T21:00:00-05:00",
+        "taken": null,
+        "url": "/v1/daisy/photo/fixd.jpg",
+        "asset": null
+      }
+    ]
+  }
+}

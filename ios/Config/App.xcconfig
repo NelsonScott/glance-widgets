@@ -1,0 +1,12 @@
+// The one place for the app's identity. Scripts read APP_BUNDLE_ID from here.
+// To run on your own iPhone, put your own values in Config/Local.xcconfig (git-ignored), for example:
+//   APP_BUNDLE_ID = com.yourname.glance
+//   APP_GROUP_ID = group.com.yourname.glance
+//   DEVELOPMENT_TEAM = ABCDE12345        (Xcode > Settings > Accounts)
+APP_DISPLAY_NAME = Glance
+APP_BUNDLE_ID = com.example.glance
+APP_GROUP_ID = group.com.example.glance
+DEVELOPMENT_TEAM =
+
+// Optional, git-ignored per-machine overrides.
+#include? "Local.xcconfig"

@@ -1,0 +1,111 @@
+name: Lefty
+options:
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+configFiles:
+  Debug: Config/App.xcconfig
+  Release: Config/App.xcconfig
+settings:
+  base:
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.10"
+    TARGETED_DEVICE_FAMILY: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "18.0"   # my phone runs iOS 18.7
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+  configs:
+    Release:
+      SWIFT_OPTIMIZATION_LEVEL: "-O"
+      SWIFT_COMPILATION_MODE: wholemodule
+      ENABLE_TESTABILITY: NO
+      DEAD_CODE_STRIPPING: YES
+      VALIDATE_PRODUCT: YES
+      DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+targets:
+  # The app: server address and token, a status line per hub section, the Look choice, the QA gallery.
+  Lefty:
+    type: application
+    platform: iOS
+    sources:
+      - path: Lefty
+      - path: Shared
+      # The repo's fixtures/ (ios/Fixtures is a link to it; the scripts copy the real files to the Mac). Bundled as
+      # a folder so the gallery can draw every state. Debug and Release both carry them: small JSON files and four placeholder photos (about 85 KB).
+      - path: Fixtures
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - target: LeftyWidgets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID)
+        PRODUCT_NAME: Lefty
+        INFOPLIST_FILE: Lefty/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Lefty/Lefty.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
+  # The widgets. Reads config and the last good state from the App Group, talks to the hub.
+  LeftyWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Widgets
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).widgets
+        PRODUCT_NAME: LeftyWidgets
+        INFOPLIST_FILE: Widgets/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Widgets/Widgets.entitlements
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+        TARGETED_DEVICE_FAMILY: "1"
+  # Logic tests (no host app): decoding every fixture, the state merge, the Today timeline math, wording.
+  LeftyTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: LeftyTests
+      - path: Shared/Model
+      - path: Shared/Store
+      - path: Shared/Net
+      - path: Shared/Logic
+      - path: Shared/Look/Look.swift
+      - path: Shared/Look/Vivid/VividPalette.swift
+      - path: Fixtures
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).tests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+  # Real WidgetKit: adds the widgets to the simulator's Home Screen, screenshots them, presses a button.
+  LeftyUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: LeftyUITests
+    dependencies:
+      - target: Lefty
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(APP_BUNDLE_ID).uitests
+        TEST_TARGET_NAME: Lefty
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+schemes:
+  Lefty:
+    build:
+      targets:
+        Lefty: all
+        LeftyUITests: [test]
+        LeftyTests: [test]
+    run:
+      config: Release
+    test:
+      config: Debug
+      targets:
+        - LeftyTests
+        - LeftyUITests
